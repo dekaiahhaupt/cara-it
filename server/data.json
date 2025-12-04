@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "username": "admin",
+      "password": "cara123",
+      "role": "admin"
+    },
+    {
+      "username": "VA7DHR",
+      "password": "DJFreakyD",
+      "role": "admin"
+    }
+  ],
+  "links": [
+    {
+      "id": 1,
+      "title": "Wiki",
+      "url": "https://wiki.cara.ampr.org",
+      "category": "Documentation",
+      "description": "Internal knowledge base"
+    },
+    {
+      "id": 2,
+      "title": "Bookstack",
+      "url": "https://docs.cara.ampr.org",
+      "category": "Documentation",
+      "description": "Project documentation"
+    },
+    {
+      "id": 3,
+      "title": "Caraham",
+      "url": "https://caraham.org",
+      "category": "Public",
+      "description": "Main public website"
+    },
+    {
+      "id": 4,
+      "title": "Proxmox",
+      "url": "https://proxmox.cara.ampr.org",
+      "category": "Infrastructure",
+      "description": "Virtualization management"
+    },
+    {
+      "id": 5,
+      "title": "TrueNAS",
+      "url": "https://nas.cara.ampr.org",
+      "category": "Infrastructure",
+      "description": "Storage management"
+    },
+    {
+      "id": 6,
+      "title": "Zabbix",
+      "url": "https://zabbix.cara.ampr.org",
+      "category": "Monitoring",
+      "description": "Network monitoring"
+    },
+    {
+      "id": 7,
+      "title": "Radmin",
+      "url": "https://radmin.cara.ampr.org",
+      "category": "Management",
+      "description": "Remote administration"
+    },
+    {
+      "title": "Tailscale Admin Panel",
+      "url": "https://tailscale.com",
+      "category": "Infrasture",
+      "description": "VPN Dashboard",
+      "id": 8
+    }
+  ]
+}
